@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisan Crafts Store - Handmade with Love</title>
+  <meta name="description" content="Discover unique handcrafted pottery, textiles, woodwork and more from local artisans. Shop authentic, sustainable crafts made with traditional techniques.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTggMTZDOCAxMC40NzcxIDEyLjQ3NzEgNiAxOCA2QzIzLjUyMjkgNiAyOCAxMC40NzcxIDI4IDE2QzI4IDIxLjUyMjkgMjMuNTIyOSAyNiAxOCAyNkMxMi40NzcxIDI2IDggMjEuNTIyOSA4IDE2WiIgZmlsbD0iI0VFMDk3OSIvPgo8L3N2Zz4K">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-icon">🏺</span>
+        <span class="logo-text">Artisan Crafts Co.</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#artisans">Artisans</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" class="cart-link">🛒 <span class="cart-count">0</span></a></li>
+      </ul>
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Handcrafted Treasures</h1>
+        <p class="hero-subtitle">Discover unique artisan crafts made with love, tradition, and sustainable practices</p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Unique Items</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">50+</span>
+            <span class="stat-label">Local Artisans</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">15</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+        </div>
+        <a href="#products" class="cta-btn">Shop Collections</a>
+      </div>
+    </section>
+    <section class="products" id="products">
+      <div class="container">
+        <h2>Featured Collections</h2>
+        <div class="category-tabs">
+          <button class="tab-btn active" data-category="all">All Products</button>
+          <button class="tab-btn" data-category="pottery">Pottery</button>
+          <button class="tab-btn" data-category="textiles">Textiles</button>
+          <button class="tab-btn" data-category="woodwork">Woodwork</button>
+        </div>
+        <div class="products-grid">
+          <div class="product-item" data-category="pottery">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=400&q=80" alt="Ceramic Vase Collection">
+              <div class="product-overlay">
+                <button class="quick-view-btn">Quick View</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Ceramic Vase Collection</h3>
+              <p class="product-artist">by Maria Rodriguez</p>
+              <p class="product-description">Handthrown stoneware vases with organic glazes</p>
+              <div class="product-price">$89.99</div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          
+          <div class="product-item" data-category="textiles">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=400&q=80" alt="Woven Wall Hanging">
+              <div class="product-overlay">
+                <button class="quick-view-btn">Quick View</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Macrame Wall Hanging</h3>
+              <p class="product-artist">by Sarah Chen</p>
+              <p class="product-description">Natural cotton cord in geometric patterns</p>
+              <div class="product-price">$125.00</div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          
+          <div class="product-item" data-category="woodwork">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=400&q=80" alt="Wooden Bowl Set">
+              <div class="product-overlay">
+                <button class="quick-view-btn">Quick View</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Handturned Bowl Set</h3>
+              <p class="product-artist">by David Thompson</p>
+              <p class="product-description">Locally sourced walnut and cherry wood</p>
+              <div class="product-price">$156.00</div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          
+          <div class="product-item" data-category="pottery">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=400&q=80" alt="Ceramic Dinnerware">
+              <div class="product-overlay">
+                <button class="quick-view-btn">Quick View</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Rustic Dinnerware Set</h3>
+              <p class="product-artist">by James Wilson</p>
+              <p class="product-description">Food-safe ceramic with matte finish</p>
+              <div class="product-price">$245.00</div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          
+          <div class="product-item" data-category="textiles">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=400&q=80" alt="Hand-woven Basket">
+              <div class="product-overlay">
+                <button class="quick-view-btn">Quick View</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Storage Basket Collection</h3>
+              <p class="product-artist">by Elena Vasquez</p>
+              <p class="product-description">Sustainable rattan and seagrass weaving</p>
+              <div class="product-price">$78.50</div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          
+          <div class="product-item" data-category="woodwork">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=400&q=80" alt="Wooden Cutting Board">
+              <div class="product-overlay">
+                <button class="quick-view-btn">Quick View</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Artisan Cutting Boards</h3>
+              <p class="product-artist">by Michael Foster</p>
+              <p class="product-description">End-grain maple with brass accents</p>
+              <div class="product-price">$95.00</div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="artisans" id="artisans">
+      <div class="container">
+        <h2>Meet Our Artisans</h2>
+        <div class="artisans-grid">
+          <div class="artisan-card">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b05b?auto=format&fit=crop&w=300&q=80" alt="Maria Rodriguez">
+            <h3>Maria Rodriguez</h3>
+            <p class="artisan-specialty">Ceramic Artist</p>
+            <p>Maria has been creating beautiful pottery for over 20 years, specializing in functional stoneware with unique glazing techniques passed down through generations.</p>
+          </div>
+          <div class="artisan-card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="David Thompson">
+            <h3>David Thompson</h3>
+            <p class="artisan-specialty">Woodworker</p>
+            <p>A master craftsman who transforms locally sourced hardwoods into stunning functional art pieces, David combines traditional techniques with modern design.</p>
+          </div>
+          <div class="artisan-card">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=80" alt="Sarah Chen">
+            <h3>Sarah Chen</h3>
+            <p class="artisan-specialty">Textile Artist</p>
+            <p>Sarah creates intricate macrame and woven pieces using sustainable materials, bringing natural textures and patterns into modern living spaces.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>Our Story</h2>
+            <p>Founded in 2010, Artisan Crafts Co. began as a small collective of local artists passionate about preserving traditional craftsmanship. Today, we're proud to showcase the work of over 50 talented artisans from across the region.</p>
+            
+            <div class="values">
+              <div class="value-item">
+                <span class="value-icon">🌱</span>
+                <h4>Sustainable</h4>
+                <p>We prioritize eco-friendly materials and sustainable practices in all our crafts.</p>
+              </div>
+              <div class="value-item">
+                <span class="value-icon">🤝</span>
+                <h4>Fair Trade</h4>
+                <p>Every artisan receives fair compensation for their skilled work and creativity.</p>
+              </div>
+              <div class="value-item">
+                <span class="value-icon">✨</span>
+                <h4>Authentic</h4>
+                <p>Each piece is genuinely handmade using time-honored techniques and traditions.</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=500&q=80" alt="Artisan workshop">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Get In Touch</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Visit Our Studio</h3>
+            <div class="contact-item">
+              <strong>Address:</strong><br>
+              123 Craftsman Lane<br>
+              Artisan District, CA 94102
+            </div>
+            <div class="contact-item">
+              <strong>Phone:</strong><br>
+              (555) 123-CRAFT
+            </div>
+            <div class="contact-item">
+              <strong>Email:</strong><br>
+              hello@artisancraftsco.com
+            </div>
+            <div class="contact-item">
+              <strong>Hours:</strong><br>
+              Mon-Sat: 10am-7pm<br>
+              Sunday: 12pm-5pm
+            </div>
+          </div>
+          <form class="contact-form">
+            <h3>Send us a message</h3>
+            <div class="form-row">
+              <input type="text" placeholder="Your Name" required>
+              <input type="email" placeholder="Your Email" required>
+            </div>
+            <input type="text" placeholder="Subject" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Artisan Crafts Co.</h4>
+          <p>Celebrating traditional craftsmanship and supporting local artisans since 2010.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" /></a>
+            <a href="#" aria-label="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram" /></a>
+            <a href="#" aria-label="Pinterest"><img src="https://cdn-icons-png.flaticon.com/512/733/733623.png" alt="Pinterest" /></a>
+            <a href="#" aria-label="Twitter"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" /></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#artisans">Artisans</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Care Instructions</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Newsletter</h4>
+          <p>Stay updated on new arrivals and artisan spotlights</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Artisan Crafts Co. All rights reserved. | Privacy Policy | Terms of Service</p>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
